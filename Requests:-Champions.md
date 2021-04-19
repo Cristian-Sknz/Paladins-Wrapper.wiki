@@ -1,0 +1,28 @@
+## Champions
+### getChampions();
+Champion requests are very simple.
+```java
+Session session = paladins.getSessions().get(0);
+EndPoint endpoint = session.getEndPoint();
+Champions champions = endpoint.getChampions(Language.English).get();
+```
+> After making a request for champions, they will be saved in PaladinsStorage so that the next requests are not counted. <br>This is done because you will always receive the same responses for that request
+### getChampion();
+This method is used to request a specific champion by Id or name. This endpoint does not exist in the official API, it is made using the getChampions() method.
+```java
+Session session = paladins.getSessions().get(0);
+EndPoint endpoint = session.getEndPoint();
+Champion champions = endpoint.getChampion(2404, Language.English).get(); //Ash :3
+```
+> If the champion does not exist, a ChampionException will be thrown.
+
+This method would be the same as:
+```java
+[...]
+long id = 2404;
+Champion champion = endpoint.getChampions(Language.English).get()
+        .getAsStream()
+        .filter(ch -> ch.getId() == id)
+        .findFirst()
+        .orElse(null);
+```
