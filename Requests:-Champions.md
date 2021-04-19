@@ -17,7 +17,7 @@ Champion champions = endpoint.getChampion(2404, Language.English).get(); //Ash :
 ```
 > If the champion does not exist, a [ChampionException](https://github.com/Cristian-Sknz/Paladins-Wrapper/blob/master/src/main/java/me/skiincraft/api/paladins/exceptions/ChampionException.java) will be thrown.
 
-> You can use the [ChampionReference](github.com/Cristian-Sknz/Paladins-Wrapper/blob/master/src/main/java/me/skiincraft/api/paladins/util/ChampionReference.java) class as a reference:
+> You can use the [ChampionReference](https://github.com/Cristian-Sknz/Paladins-Wrapper/blob/master/src/main/java/me/skiincraft/api/paladins/util/ChampionReference.java) class as a reference:
 ```java
 endpoint.getChampion(ChampionReference.Ash, Language.English).get();
 ```
