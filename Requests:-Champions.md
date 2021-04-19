@@ -1,5 +1,5 @@
 ## Champions
-### getChampions();
+### All Champions
 Champion requests are very simple.
 ```java
 Session session = paladins.getSessions().get(0);
@@ -7,7 +7,7 @@ EndPoint endpoint = session.getEndPoint();
 Champions champions = endpoint.getChampions(Language.English).get();
 ```
 > After making a request for champions, they will be saved in [PaladinsStorage](https://github.com/Cristian-Sknz/Paladins-Wrapper/blob/master/src/main/java/me/skiincraft/api/paladins/storage/PaladinsStorage.java) so that the next requests are not counted. <br>This is done because you will always receive the same responses for that request
-### getChampion();
+### Specific Champion
 This method is used to request a specific champion by Id or name. This endpoint does not exist in the official API, it is made using the getChampions() method.
 ```java
 Session session = paladins.getSessions().get(0);
