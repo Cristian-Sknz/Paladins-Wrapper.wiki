@@ -8,8 +8,8 @@
    <li><a href="https://github.com/Cristian-Sknz/Paladins-Wrapper/wiki/Requests">Requests</a>
    <ul>
       <li><a href="https://github.com/Cristian-Sknz/Paladins-Wrapper/wiki/Requests:-Champions">Champions</a>
-      <li><a href="https://github.com/Cristian-Sknz/Paladins-Wrapper/wiki/Creating-sessions">Players</a>
-      <li><a href="https://github.com/Cristian-Sknz/Paladins-Wrapper/wiki/Creating-sessions">Matchs</a>
-      <li><a href="https://github.com/Cristian-Sknz/Paladins-Wrapper/wiki/Creating-sessions">Others</a>
+      <li><a href="https://github.com/Cristian-Sknz/Paladins-Wrapper/wiki/Requests:-Players">Players</a>
+      <li><a href="https://github.com/Cristian-Sknz/Paladins-Wrapper/wiki/Requests:-Matchs">Matchs</a>
+      <li><a href="https://github.com/Cristian-Sknz/Paladins-Wrapper/wiki/Requests:-Others">Others</a>
    </ul>
 </ul>
