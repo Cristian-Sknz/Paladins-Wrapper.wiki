@@ -13,6 +13,7 @@ This method is used to request a specific champion by Id or name. This endpoint 
 Session session = paladins.getSessions().get(0);
 EndPoint endpoint = session.getEndPoint();
 Champion champions = endpoint.getChampion(2404, Language.English).get(); //Ash :3
+                //or endpoint.getChampion("Ash", Language.English).get();
 ```
 > If the champion does not exist, a [ChampionException](https://github.com/Cristian-Sknz/Paladins-Wrapper/blob/master/src/main/java/me/skiincraft/api/paladins/exceptions/ChampionException.java) will be thrown.
 
