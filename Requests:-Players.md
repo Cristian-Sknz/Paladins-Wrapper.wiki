@@ -9,7 +9,7 @@ You can search for players by Nickname and can filter by platform.
 // [...]
 EndPoint endpoint = session.getEndPoint();
 SearchPlayers result = endpoint.searchPlayer("frzgod", Platform.PC).get();
-// If you leave the 'Platform' parameter null, no platform will be filtered.
+// If the Platform parameter is null, no platform will be filtered.
 ```
 > When searching for a player you get a collection, with all players who have the same or similar nickname.
 
