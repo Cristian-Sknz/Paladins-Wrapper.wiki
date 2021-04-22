@@ -1,4 +1,5 @@
-## Champions
+## <img src="https://i.imgur.com/upEy5T5.png" alt="Ousu!" width="30"/> Champions
+
 ### All Champions
 Champion requests are very simple.
 ```java
